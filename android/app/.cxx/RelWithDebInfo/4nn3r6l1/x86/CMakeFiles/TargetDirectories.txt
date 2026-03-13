@@ -1,0 +1,2 @@
+/Users/fatemah/FP/kelshi/android/app/.cxx/RelWithDebInfo/4nn3r6l1/x86/CMakeFiles/edit_cache.dir
+/Users/fatemah/FP/kelshi/android/app/.cxx/RelWithDebInfo/4nn3r6l1/x86/CMakeFiles/rebuild_cache.dir
